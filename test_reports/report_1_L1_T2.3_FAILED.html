@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Test Results</title>
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/css/bootstrap.min.css" rel="stylesheet">
+    <script src="http://ajax.googleapis.com/ajax/libs/jquery/2.1.4/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/js/bootstrap.min.js"></script>
+    <script src="http://code.jquery.com/ui/1.10.3/jquery-ui.js"></script>
+</head>
+
+<body>
+<div class="container">
+    <div class="jumbotron">
+        <h3><small>Generated on Oct 17, 2025 at 11:03 UTC</small></h3>
+        <h1>
+            Test Results</h1>
+        <p>
+            Finished in 0.00s, 2197.16 tests/s, 1098.58 assertions/s
+        </p>
+        <p>
+            <strong>
+            <span class="">8 tests</span>,
+            <span class=""> 4 assertions</span>,
+            <span class="text-danger"> 2 failures</span>,
+            <span class="text-danger"> 5 errors</span>,
+            <span class=""> 0 skips</span>
+            </strong>
+        </p>
+
+        <div class="progress">
+            <div class="progress-bar progress-bar-info" style="width: 13%">
+                13% passed
+            </div>
+            <div class="progress-bar progress-bar-danger" style="width: 87%">
+                87% failed
+            </div>
+            <div class="progress-bar progress-bar-warning" style="width: 0%">
+                0% skipped
+            </div>
+        </div>
+
+
+    </div>
+
+    
+        <div class="panel panel-default">
+            <div class="panel-heading"><strong>Тест метода coprime_divisor</strong>
+                <span class="pull-right">
+                    <span class="">2 tests</span>,
+                    <span class=""> 0 assertions</span>,
+                    <span class=""> 0 failures</span>,
+                    <span class="text-danger"> 2 errors</span>,
+                    <span class=""> 0 skips</span>,
+                    <span> finished in 0.0003s</span>
+                </span>
+            </div>
+            <div class="panel-body">
+                <div class="list-group">
+                    
+                        <div class="list-group-item">
+                            <h5 class="list-group-item-heading">
+                                
+                                    <span class="glyphicon glyphicon-remove text-danger"  aria-hidden="true"></span>
+                                
+                                test_large_numbers
+                                <span class="pull-right">
+                                    Assertions 0, time 0.000281s
+                                </span>
+                            </h5>
+                            
+                                <pre class="list-group-item-text">/app/src/numeric_algorithms.rb:16
+
+NameError: uninitialized constant True
+    src/numeric_algorithms.rb:16:in `gcd'
+    src/numeric_algorithms.rb:45:in `block in coprime_divisor'
+    src/numeric_algorithms.rb:37:in `each'
+    src/numeric_algorithms.rb:37:in `coprime_divisor'
+    tests/lab1/task2/opt2_test.rb:192:in `test_large_numbers'</pre>
+                            
+                        </div>
+                    
+                        <div class="list-group-item">
+                            <h5 class="list-group-item-heading">
+                                
+                                    <span class="glyphicon glyphicon-remove text-danger"  aria-hidden="true"></span>
+                                
+                                test_regular_numbers
+                                <span class="pull-right">
+                                    Assertions 0, time 0.000066s
+                                </span>
+                            </h5>
+                            
+                                <pre class="list-group-item-text">/app/src/numeric_algorithms.rb:18
+
+NameError: uninitialized constant False
+    src/numeric_algorithms.rb:18:in `gcd'
+    src/numeric_algorithms.rb:45:in `block in coprime_divisor'
+    src/numeric_algorithms.rb:37:in `each'
+    src/numeric_algorithms.rb:37:in `coprime_divisor'
+    tests/lab1/task2/opt2_test.rb:170:in `test_regular_numbers'</pre>
+                            
+                        </div>
+                    
+                </div>
+            </div>
+        </div>
+    
+        <div class="panel panel-default">
+            <div class="panel-heading"><strong>Тест метода eulers</strong>
+                <span class="pull-right">
+                    <span class="">4 tests</span>,
+                    <span class=""> 2 assertions</span>,
+                    <span class=""> 0 failures</span>,
+                    <span class="text-danger"> 3 errors</span>,
+                    <span class=""> 0 skips</span>,
+                    <span> finished in 0.0004s</span>
+                </span>
+            </div>
+            <div class="panel-body">
+                <div class="list-group">
+                    
+                        <div class="list-group-item">
+                            <h5 class="list-group-item-heading">
+                                
+                                    <span class="glyphicon glyphicon-remove text-danger"  aria-hidden="true"></span>
+                                
+                                test_prime_numbers
+                                <span class="pull-right">
+                                    Assertions 0, time 0.000137s
+                                </span>
+                            </h5>
+                            
+                                <pre class="list-group-item-text">/app/src/numeric_algorithms.rb:16
+
+NameError: uninitialized constant True
+    src/numeric_algorithms.rb:16:in `gcd'
+    src/numeric_algorithms.rb:4:in `block in eulers'
+    src/numeric_algorithms.rb:3:in `each'
+    src/numeric_algorithms.rb:3:in `eulers'
+    tests/lab1/task2/opt2_test.rb:59:in `test_prime_numbers'</pre>
+                            
+                        </div>
+                    
+                        <div class="list-group-item">
+                            <h5 class="list-group-item-heading">
+                                
+                                    <span class="glyphicon glyphicon-remove text-danger"  aria-hidden="true"></span>
+                                
+                                test_product_of_primes
+                                <span class="pull-right">
+                                    Assertions 0, time 0.000125s
+                                </span>
+                            </h5>
+                            
+                                <pre class="list-group-item-text">/app/src/numeric_algorithms.rb:16
+
+NameError: uninitialized constant True
+    src/numeric_algorithms.rb:16:in `gcd'
+    src/numeric_algorithms.rb:4:in `block in eulers'
+    src/numeric_algorithms.rb:3:in `each'
+    src/numeric_algorithms.rb:3:in `eulers'
+    tests/lab1/task2/opt2_test.rb:76:in `test_product_of_primes'</pre>
+                            
+                        </div>
+                    
+                        <div class="list-group-item">
+                            <h5 class="list-group-item-heading">
+                                
+                                    <span class="glyphicon glyphicon-remove text-danger"  aria-hidden="true"></span>
+                                
+                                test_small_numbers
+                                <span class="pull-right">
+                                    Assertions 0, time 0.000093s
+                                </span>
+                            </h5>
+                            
+                                <pre class="list-group-item-text">/app/src/numeric_algorithms.rb:16
+
+NameError: uninitialized constant True
+    src/numeric_algorithms.rb:16:in `gcd'
+    src/numeric_algorithms.rb:4:in `block in eulers'
+    src/numeric_algorithms.rb:3:in `each'
+    src/numeric_algorithms.rb:3:in `eulers'
+    tests/lab1/task2/opt2_test.rb:37:in `test_small_numbers'</pre>
+                            
+                        </div>
+                    
+                        <div class="list-group-item">
+                            <h5 class="list-group-item-heading">
+                                
+                                    <span class="glyphicon glyphicon-ok text-info" aria-hidden="true"></span>
+                                
+                                test_non_positive_numbers
+                                <span class="pull-right">
+                                    Assertions 2, time 0.000045s
+                                </span>
+                            </h5>
+                            
+                        </div>
+                    
+                </div>
+            </div>
+        </div>
+    
+        <div class="panel panel-default">
+            <div class="panel-heading"><strong>Тест метода sum_of_digits_divisible_by_three</strong>
+                <span class="pull-right">
+                    <span class="">2 tests</span>,
+                    <span class=""> 2 assertions</span>,
+                    <span class="text-danger"> 2 failures</span>,
+                    <span class=""> 0 errors</span>,
+                    <span class=""> 0 skips</span>,
+                    <span> finished in 0.0001s</span>
+                </span>
+            </div>
+            <div class="panel-body">
+                <div class="list-group">
+                    
+                        <div class="list-group-item">
+                            <h5 class="list-group-item-heading">
+                                
+                                    <span class="glyphicon glyphicon-remove text-danger"  aria-hidden="true"></span>
+                                
+                                test_large_numbers
+                                <span class="pull-right">
+                                    Assertions 1, time 0.000057s
+                                </span>
+                            </h5>
+                            
+                                <pre class="list-group-item-text">/app/tests/lab1/task2/opt2_test.rb:141
+
+Для input=963963963 ожидалось: 54, а получено: 9.
+Expected: 54
+  Actual: 9</pre>
+                            
+                        </div>
+                    
+                        <div class="list-group-item">
+                            <h5 class="list-group-item-heading">
+                                
+                                    <span class="glyphicon glyphicon-remove text-danger"  aria-hidden="true"></span>
+                                
+                                test_positive_numbers
+                                <span class="pull-right">
+                                    Assertions 1, time 0.000039s
+                                </span>
+                            </h5>
+                            
+                                <pre class="list-group-item-text">/app/tests/lab1/task2/opt2_test.rb:112
+
+Для input=123 ожидалось: 3, а получено: 1.
+Expected: 3
+  Actual: 1</pre>
+                            
+                        </div>
+                    
+                </div>
+            </div>
+        </div>
+    
+</div>
+</body>
+</html>

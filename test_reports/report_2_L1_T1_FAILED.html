@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Error Report</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        pre { background-color: #f5f5f5; padding: 10px; border-radius: 5px; }
+        .error { color: #d9534f; }
+    </style>
+</head>
+<body>
+    <h1 class="error">Test Execution Failed</h1>
+    <p>Error occurred while running tests for: tests/lab1/task1_test.rb</p>
+    <h2>Error Details:</h2>
+    <pre>./tests/lab1/task1_test.rb:2:in `require_relative': cannot load such file -- /app/src/hello_world.rb (LoadError)
+	from ./tests/lab1/task1_test.rb:2:in `<main>'</pre>
+</body>
+</html>
